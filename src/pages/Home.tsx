@@ -14,12 +14,12 @@ const selectedProjects = [
 
 export default function Home() {
   return <>
-    <Seo title="Computer Engineer" description="Irfan Uruçi builds operating-system, machine-learning, distributed, and application systems." />
+    <Seo title="Computer Engineer" description="Irfan Uruçi builds Linux systems, virtualization tools, machine learning systems, and native apps." />
     <section className="hero shell">
       <div>
         <p className="eyebrow">Computer Engineer</p>
         <h1>Irfan Uruçi</h1>
-        <p className="lede">I build operating-system tooling, model inference infrastructure, distributed systems, and applications. My machine learning research focuses on model adaptation, evaluation, and deployment.</p>
+        <p className="lede">I develop IULinux, work on virtualization and distributed systems, and build native apps. I also fine-tune and evaluate models and test how they run on different hardware.</p>
         <div className="actions">
           <Link className="button primary" to="/projects">Engineering projects</Link>
           <Link className="button secondary" to="/research">Research & publications</Link>

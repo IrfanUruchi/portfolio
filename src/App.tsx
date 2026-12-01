@@ -1,6 +1,8 @@
 import { useEffect } from 'react';
 import { Navigate, Route, Routes, useLocation } from 'react-router-dom';
 import Layout from './components/Layout';
+import { playAIgroundPrivacyPath } from './data/iosApps';
+import PlayAIgroundPrivacy from './pages/PlayAIgroundPrivacy';
 import { iulinuxPublicationsPath } from './data/iulinux';
 import About from './pages/About';
 import Contact from './pages/Contact';
@@ -52,6 +54,7 @@ export default function App() {
         <Route path="/ios/engtoolbox/privacy" element={<EngToolBoxPrivacy />} />
         <Route path="/ios/engtoolbox/support" element={<EngToolBoxSupport />} />
         <Route path="/ios/smart-study-planner/privacy-policy" element={<SmartStudyPlannerPrivacy />} />
+        <Route path={playAIgroundPrivacyPath} element={<PlayAIgroundPrivacy />} />
         <Route path="/ios/:slug" element={<IOSDetail />} />
         <Route path="/iulinux" element={<IULinux />} />
         <Route path="*" element={<NotFound />} />

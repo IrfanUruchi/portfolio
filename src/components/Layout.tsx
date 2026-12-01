@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState, type ReactNode } from 'react';
 import { Link, NavLink, useLocation } from 'react-router-dom';
 import { siteConfig } from '../config';
+import { playAIgroundPrivacyPath } from '../data/iosApps';
 
 type Theme = 'light' | 'dark';
 
@@ -72,6 +73,8 @@ export default function Layout({ children }: { children: ReactNode }) {
           <h2>App support & privacy</h2>
           <Link to="/ios/engtoolbox/support">EngToolBox Support</Link>
           <Link to="/ios/engtoolbox/privacy">EngToolBox Privacy</Link>
+          <Link to={playAIgroundPrivacyPath}>PlayAIground Privacy</Link>
+          <Link to="/ios/playaiground#support">PlayAIground Support</Link>
           <Link to="/ios/smart-study-planner/privacy-policy">Smart Study Planner Privacy</Link>
         </nav>
         <small>© {new Date().getFullYear()} Irfan Uruçi</small>
