@@ -76,11 +76,11 @@ export default function IULinuxPublications() {
       <article className="publication-handbook">
         <p className="section-label">Operating system documentation</p>
         <h3>{release.name} — Technical and User Handbook</h3>
-        <p className="metadata">Public Release edition · <time dateTime={release.date}>{release.published}</time> · 48 pages · 18 chapters · 18 figures · 12 tables · 3 appendices</p>
-        <p>Practical guidance on verifying and installing Beta 1, configuring a workstation, managing updates and profiles, and recovering configuration. It also records the boundaries of the Beta 1 qualification.</p>
+        <p className="metadata">Public Release edition · <time dateTime={release.date}>{release.published}</time> · 61 pages</p>
+        <p>Covers installation, workstation configuration, package updates, and recovery.</p>
         <div className="actions">
-          <a className="button primary" href={release.website + 'handbook.html'}>Read handbook online</a>
-          <a className="button secondary" href={release.website + 'assets/downloads/IULinux-0.2-Beta1-Handbook.pdf'}>Download handbook PDF</a>
+          <a className="button primary" href={release.handbook}>Read handbook online</a>
+          <a className="button secondary" href={release.website + '#download'}>Release downloads</a>
         </div>
       </article>
     </section>

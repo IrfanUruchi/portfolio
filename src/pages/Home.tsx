@@ -31,7 +31,7 @@ export default function Home() {
         <div className="showcase-copy">
           <p className="eyebrow">Operating systems · Public Beta</p>
           <h2>{release.name}</h2>
-          <p>An independent Linux workstation distribution built on Ubuntu 26.04 LTS and KDE Plasma, with native system settings, signed software distribution, and configuration recovery.</p>
+          <p>A KDE Plasma workstation built on Ubuntu 26.04 LTS. Beta 2 brings protected package updates and persistent processor power presets.</p>
           <Link className="button secondary" to="/iulinux">View the engineering project</Link>
         </div>
         <img src={release.screenshot} alt={release.screenshotAlt} width="2048" height="1276" fetchPriority="high" />
