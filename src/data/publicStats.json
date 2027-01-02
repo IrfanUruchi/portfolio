@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-28T22:35:00.202Z",
+  "updatedAt": "2027-01-02T06:35:31.995Z",
   "github": {
     "publicRepositories": 61,
-    "lastSuccessAt": "2026-12-28T22:35:00.202Z"
+    "lastSuccessAt": "2027-01-02T06:35:31.995Z"
   },
   "huggingFace": {
-    "publicModels": 103,
+    "publicModels": 106,
     "publicDatasets": 11,
-    "lastSuccessAt": "2026-12-28T22:35:00.202Z"
+    "lastSuccessAt": "2027-01-02T06:35:31.995Z"
   },
   "dockerHub": {
     "publicRepositories": 21,
-    "lastSuccessAt": "2026-12-28T22:35:00.202Z"
+    "lastSuccessAt": "2027-01-02T06:35:31.995Z"
   }
 }
